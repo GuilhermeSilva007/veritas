@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Página Inicial</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Source+Sans+3:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body>
+    <header>
+      <a href="index.html">
+        <img src="../img/logo-oficial.png" alt="Logo Veritas" />
+      </a>
+
+      <button
+        class="menu-toggle"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="navegacao"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="navegacao">
+        <ul>
+          <li>
+            <a href="index.html">INÍCIO</a>
+          </li>
+
+          <li class="item-submenu">
+            <button class="submenu-toggle" aria-expanded="false">
+              DOUTRINA
+              <span class="seta"></span>
+            </button>
+
+            <ul class="submenu">
+              <li><a href="#">CATECISMO DA IGREJA CATÓLICA</a></li>
+              <li><a href="#">DOGMAS E VERDADES DA FÉ</a></li>
+              <li><a href="#">CONCÍLIOS</a></li>
+              <li><a href="#">TEOLOGIA</a></li>
+              <li><a href="#">FILOSOFIA</a></li>
+            </ul>
+          </li>
+
+          <li class="item-submenu">
+            <button class="submenu-toggle" aria-expanded="false">
+              LITURGIA
+              <span class="seta"></span>
+            </button>
+
+            <ul class="submenu">
+              <li><a href="#">SANTA MISSA</a></li>
+              <li><a href="#">LITURGIA TRADICIONAL</a></li>
+              <li><a href="#">SACRAMENTOS</a></li>
+            </ul>
+          </li>
+
+          <li class="item-submenu">
+            <button class="submenu-toggle" aria-expanded="false">
+              ORAÇÕES E DEVOÇÕES
+              <span class="seta"></span>
+            </button>
+
+            <ul class="submenu">
+              <li><a href="#">ORAÇÕES FUNDAMENTAIS</a></li>
+              <li><a href="#">ORAÇÕES EM LATIM</a></li>
+              <li><a href="#">DEVOÇÕES</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="banner">
+        <h1>Cristo reina. Sempre.</h1>
+        <p>Conheça mais →</p>
+      </section>
+
+      <section class="destaques">
+        <h2>Em Destaque</h2>
+        <ul class="card-destaque">
+            <li>
+                <a href="#">
+                    <h3>Doutrina</h3>
+                    <p>Aprenda a Fé</p>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <h3>Liturgia</h3>
+                    <p>Viva a Igreja</p>
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <h3>Orações</h3>
+                    <p>Reze conosco</p>
+                </a>
+            </li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="../js/menu.js"></script>
+  </body>
+</html>
