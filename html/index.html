@@ -15,6 +15,7 @@
 
     <link rel="stylesheet" href="../css/reset.css" />
     <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
   </head>
 
   <body>
@@ -37,7 +38,7 @@
       <nav id="navegacao">
         <ul>
           <li>
-            <a href="index.html">INÍCIO</a>
+            <a class="ativo" href="index.html">INÍCIO</a>
           </li>
 
           <li class="item-submenu">
@@ -91,29 +92,104 @@
       </section>
 
       <section class="destaques">
-        <h2>Em Destaque</h2>
         <ul class="card-destaque">
-            <li>
-                <a href="#">
-                    <h3>Doutrina</h3>
-                    <p>Aprenda a Fé</p>
-                </a>
-            </li>
-            <li>
-                <a href="#">
-                    <h3>Liturgia</h3>
-                    <p>Viva a Igreja</p>
-                </a>
-            </li>
+          <li>
+            <a href="#">
+              <img
+                class="icon-destaque"
+                src="../img/book-open.svg"
+                alt="Livro Aberto"
+              />
+              <h3>Doutrina</h3>
+              <p>Aprenda a Fé</p>
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <img
+                src="../img/church.svg"
+                alt="icone igreja"
+                class="icon-destaque"
+              />
+              <h3>Liturgia</h3>
+              <p>Viva a Igreja</p>
+            </a>
+          </li>
 
-            <li>
-                <a href="#">
-                    <h3>Orações</h3>
-                    <p>Reze conosco</p>
-                </a>
-            </li>
+          <li>
+            <a href="#">
+              <img
+                src="../img/hands-praying.svg"
+                alt="icon maos orando"
+                class="icon-destaque"
+              />
+              <h3>Orações</h3>
+              <p>Reze conosco</p>
+            </a>
+          </li>
+        </ul>
+        <h2>Em Destaque</h2>
+        <ul class="container-destaque">
+          <li>
+            <img src="../img/papa.webp" alt="foto-papa" />
+            <h3>O Papa exorta à fé firme em Cristo</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eius
+              asperiores reiciendis dolor rem vel modi, ad quia quos minima
+              officiis. Eum rem alias itaque obcaecati temporibus nulla at
+              aspernatur tempora.
+            </p>
+            <a href="#">Leia Mais →</a>
+          </li>
+          <li>
+            <img src="../img/missatridentina.jpg" alt="foto-missatridentina" />
+            <h3>A beleza da Liturgia Tradicional</h3>
+            <p>
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+              Veritatis laudantium iure omnis repudiandae similique inventore
+              corporis dolor rerum fuga porro, ex, consectetur itaque atque
+              minus quidem, expedita nostrum recusandae. Officia!X
+            </p>
+            <a href="#">Leia Mais →</a>
+          </li>
+          <li>
+            <img src="../img/maria.jpg" alt="foto-virgemmaria" />
+            <h3>Maria, modelo de esperança</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Non
+              cumque impedit accusantium animi molestiae ratione facilis, id ex
+              adipisci illum sapiente cum, excepturi doloremque maiores
+              consequuntur repellendus quisquam fugiat atque.
+            </p>
+            <a href="#">Leia Mais →</a>
+          </li>
         </ul>
       </section>
+      <section class="terco">
+        <h2>Reze o Terço</h2>
+        <p>Uma oração curta que muda o seu dia</p>
+        <a href="#">Rezar agora →</a>
+      </section>
+      <footer>
+        <h2>Siga-nos</h2>
+        <a class="redes" href="#">
+          <img src="../img/instagram.svg" alt="icon-instagram" />
+        </a>
+
+        <a class="redes" href="#">
+          <img src="../img/facebook.svg" alt="icon-facebook" />
+        </a>
+        <div class="container-footer">
+          <div class="direito">
+            <p>Veritas Catholica © 2026. Todos os direitos reservados</p>
+          </div>
+          <div class="links">
+            <a href="#">Sobre</a>
+            <a href="#">Ajuda</a>
+            <a href="#">Contato</a>
+          </div>
+        </div>
+      </footer>
     </main>
 
     <script src="../js/menu.js"></script>
